@@ -1,0 +1,241 @@
+#page-topbar .navbar-header .navbar-logo-box, #page-topbar{
+    background-color: #51AA3E !important;
+    color: #fff;
+}
+
+.sidebar-left{
+    background-color: #51AA3E !important;
+}
+
+.top-icon i {
+    color: #fff;
+}
+
+.admin-user-info .admin-name{
+    color: #fff;
+}
+
+.sidebar-left #sidebar-menu ul > li > a{
+    color: #fff;
+}
+
+.sidebar-left #sidebar-menu ul > li > a:hover {
+ color: #fff;
+}
+.sidebar-left #sidebar-menu ul > li > a:hover i {
+  color: #fff;
+}
+
+.sidebar-left #sidebar-menu .mm-active > a{
+    color: #fff !important;
+}
+
+.sidebar-left #sidebar-menu ul.left-menu > li.mm-active > a{
+    background: #439b31;
+    color: #fff !important;
+}
+
+.sidebar-left #sidebar-menu ul.left-menu > li > a:nth-of-type(1)::before{
+    background-color: #171717;
+}
+.sidebar-left #sidebar-menu .has-arrow:after{
+    color: #fff !important;
+}
+
+.sidebar-left #sidebar-menu ul > li ul.sub-menu li a:hover{
+    color: #fff !important;
+}
+
+.sidebar-left #sidebar-menu ul > li ul.sub-menu li a::before {
+    background-color: #439b31;
+    border: 2px solid #fff;
+}
+
+.sidebar-left #sidebar-menu ul > li ul.sub-menu li a:hover::before{
+    background-color: #439b31;
+    border: 2px solid #fff;
+}
+
+.sidebar-left #sidebar-menu ul.left-menu li li.mm-active{
+   background-color: #439b31; 
+}
+
+[data-sidebar=small] .sidebar-left #sidebar-menu > ul > li ul.sub-menu{
+    background-color: #439b31;
+}
+
+[data-sidebar=small] .sidebar-left #sidebar-menu > ul > li ul.sub-menu::after {
+    content: "";
+    position: absolute;
+    top: 25px;
+    left: -6.5px;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    border-right: 9px #439b31;
+}
+[data-sidebar=small] .sidebar-left #sidebar-menu > ul > li:hover > a{
+    background-color: #439b31;
+    color: #fff;
+}
+[data-sidebar=small] .sidebar-left #sidebar-menu > ul > li:hover > a i{
+    color: #fff;
+}
+
+.progress-wrap::before {
+    color: #439b31;
+    opacity: 0;
+    z-index: 2;
+}
+
+.progress-wrap svg path {
+    stroke: #439b31;
+    
+}
+
+/*.form-control{*/
+/*    padding: 14px 12px;*/
+/*    font-size: 16px;*/
+/*}*/
+
+.select2-container .selection .select2-selection--single{
+    border-color: #ccc !important;
+    font-size: 1rem;
+}
+
+.form-control {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    background-color: #FFF;
+    border-radius: 4px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+    background-color: #FFF;
+    border-color: #439b31;  /* Blue border on focus */
+    box-shadow: 0 0 5px rgba(77, 144, 254, 0.6); /* Blue glow effect */
+    outline: none; /* Remove the default outline */
+}
+
+/* When the form-control is hovered */
+.form-control:hover {
+    background-color: #FFF;
+    border-color: #439b31; /* Lighter blue border on hover */
+}
+
+/* When the form-control is active (clicked) */
+.form-control:active {
+    background-color: #FFF;
+    border-color: #439b31;  /* Darker blue border when active */
+    box-shadow: 0 0 5px rgba(0, 102, 204, 0.6); /* Darker blue glow effect */
+}
+
+
+.btn-primary {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #51AA3E;
+    --bs-btn-border-color: #51AA3E;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #171717;
+    --bs-btn-hover-border-color: #171717;
+    --bs-btn-focus-shadow-rgb: 139, 105, 170;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: rgb(182.2, 149.4, 211);
+    --bs-btn-active-border-color: #171717;
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: #51AA3E;
+    --bs-btn-disabled-border-color: #51AA3E;
+}
+
+.btn-success:hover{
+    color: #fff;
+    text-decoration: none;
+    background-color: #000;
+    border-color: #000;
+}
+
+.btn-check:checked + .btn, :not(.btn-check) + .btn:active, .btn:first-child:active, .btn.active, .btn.show {
+  color: #fff;
+  background-color: #171717;
+  border-color: #171717;
+}
+
+.avatar-progress {
+    width: 64px;
+    height: 64px;
+    min-width: 64px;
+}
+
+
+.admin-user-info .btn, .admin-user-info button{
+    background: transparent !important;
+    border-color: transparent !important;
+    background-color: transparent !important;
+}
+
+
+::selection {
+  background: #51A93E; /* green highlight */
+  color: #fff;         /* text color on selection */
+}
+
+/* For Firefox */
+::-moz-selection {
+  background: #51A93E;
+  color: #fff;
+}
+
+
+.sidebar-left #sidebar-menu .mm-active > a.mm-active::before, .sidebar-left #sidebar-menu .mm-active > a.active::before
+ {
+    background-color: #000 !important;
+    border-color: var(--bs-light);
+}
+
+.swal2-actions{
+    gap: 10px;
+}
+
+.sidebar-left #sidebar-menu ul.left-menu li a i{
+    width: 17px !important;
+}
+
+.dropdown{
+    width: fit-content;
+}
+
+.form-control, .btn, .select2-container .select2-selection--single{
+    height: 42px !important;
+}
+.select2-container .select2-selection--single .select2-selection__rendered {
+    line-height: 39px !important;
+}
+.select2-container .select2-selection--single .select2-selection__arrow {
+    top: 4px !important;
+}
+
+textarea.form-control{
+    height: auto !important;
+}
+
+.btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    line-height: normal;
+}
+
+.btn-mini{
+    height: 30px !important;
+}
+
+input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
+    -webkit-text-fill-color: inherit !important;
+}
